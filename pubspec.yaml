@@ -1,0 +1,48 @@
+name: fruitdoor
+description: "Fruit subscription app."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_native_splash: ^2.4.7
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  flutter_bloc: ^9.1.1
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+# 🍎 APP ICON CONFIG
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icon/app_icon.png
+  adaptive_icon_background: "#4CAF50"
+  remove_alpha_ios: true
+
+# 🌿 NATIVE SPLASH CONFIG
+flutter_native_splash:
+  color: "#F6FBEF"
+  image: assets/splashscreen.png
+  android: true
+  ios: true
+
+  android_12:
+    color: "#F6FBEF"
+    image: assets/splashscreen.png
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
